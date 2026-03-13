@@ -1,0 +1,36 @@
+@startuml
+title Modèle Entités - SchoolPrepar
+
+entity Filiere {
+  * id : int
+  --
+  nom : string
+}
+
+entity Etablissement {
+  * id : int
+  --
+  nom : string
+  ville : string
+}
+
+entity RendezVous {
+  * id : int
+  --
+  date : datetime
+  etudiant_id : int
+}
+
+entity Conseiller {
+  * id : int
+  --
+  nom : string
+}
+
+Filiere ||--o{ RendezVous
+Etablissement ||--o{ Filiere
+Conseiller ||--o{ RendezVous
+
+note bottom: Entités inférées des controllers/templates
+@enduml
+

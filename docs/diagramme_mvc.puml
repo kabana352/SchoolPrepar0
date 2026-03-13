@@ -1,0 +1,27 @@
+@startuml
+title Architecture MVC - SchoolPrepar
+
+package "Controller" {
+  [HomeController]
+  [FiliereController]
+  [EtablissementController]
+  [RendezVousController]
+  [ConseillerController]
+  [EventController]
+  [AdminController]
+}
+
+package "Model" {
+  note right: Entités Doctrine\n(Filiere, Etablissement,\nRendezVous, etc.)
+}
+
+package "View" {
+  [Twig Templates:\nhome/, filiere/, etc.]
+}
+
+Controller --> Model
+Controller --> View : render()
+
+Model --> "DB" : Doctrine ORM
+@enduml
+

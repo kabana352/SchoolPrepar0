@@ -1,0 +1,53 @@
+{% extends 'base.html.twig' %}
+
+
+{% block body %}
+
+<header style="background:#2c3e50; color:white; padding:20px;">
+    <h1>SchoolPrepar</h1>
+    <nav>
+        <a href="/" style="color:white; margin-right:15px;">Accueil</a>
+        <a href="/filieres" style="color:white; margin-right:15px;">Filières</a>
+        <a href="/etablissements" style="color:white; margin-right:15px;">Établissements</a>
+        <a href="/conseillers" style="color:white; margin-right:15px;">Conseillers</a>
+        <a href="/events" style="color:white; margin-right:15px;">Événements</a>
+         <a href="/rendezvous" style="color:white;">rendez-vous</a>
+    </nav>
+</header>
+
+<section style="padding:40px; text-align:center;">
+    <h2>Bienvenue sur SchoolPrepar</h2>
+    <p>
+        La plateforme qui vous aide à choisir votre orientation scolaire et professionnelle.
+    </p>
+
+    <form method="get" action="/filieres" style="margin-top:20px;">
+        <input type="text" name="search" placeholder="Rechercher une filière..." 
+        style="padding:10px; width:300px;">
+        <button type="submit" style="padding:10px;">Rechercher</button>
+    </form>
+</section>
+
+<section style="padding:40px; background:#f4f4f4;">
+    <h2 style="text-align:center;">Fonctionnalités principales</h2>
+
+    <div style="display:flex; justify-content:space-around; margin-top:30px;">
+
+        <div style="width:30%; text-align:center;">
+            <h3>Filières</h3>
+            <p>Découvrez les différentes filières d’études et leurs débouchés professionnels.</p>
+        </div>
+
+        <div style="width:30%; text-align:center;">
+            <h3>Conseillers</h3>
+            <p>Discutez avec des conseillers et des professionnels pour vous guider.</p>
+        </div>
+
+        <div style="width:30%; text-align:center;">
+            <h3>Événements</h3>
+            <p>Participez à des webinaires et des événements d’orientation.</p>
+        </div>
+
+    </div>
+</section>
+{% endblock %}
