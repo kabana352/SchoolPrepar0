@@ -1,15 +1,34 @@
-{% extends 'base.html.twig' %}
 
-{% block title %}Conseillers{% endblock %}
+{% extends 'front/base_front.html.twig' %}
+
+{% block title %}Conseillers - SCHOOLPREPAR{% endblock %}
 
 {% block body %}
-
-<h2>Nos conseillers</h2>
-
-<ul>
-<li>Jean Dupont - Orientation universitaire</li>
-<li>Marie Lawson - Carrière informatique</li>
-<li>Koffi Mensah - Conseiller académique</li>
-</ul>
-
+<div class="container my-5">
+    <h1 class="mb-4">Liste des Conseillers</h1>
+    <div class="row">
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="{{ asset('dasher-1.0.0/assets/images/avatar/avatar-1.jpg') }}" class="card-img-top" alt="Conseiller">
+                <div class="card-body">
+                    <h5 class="card-title">M. Dupont</h5>
+                    <p class="card-text">Expert en orientation scientifique.</p>
+                    <a href="#" class="btn btn-primary">Prendre RDV</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="{{ asset('dasher-1.0.0/assets/images/avatar/avatar-2.jpg') }}" class="card-img-top" alt="Conseiller">
+                <div class="card-body">
+                    <h5 class="card-title">Mme Martin</h5>
+                    <p class="card-text">Spécialiste filières littéraires.</p>
+                    <a href="#" class="btn btn-primary">Prendre RDV</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <a href="{{ path('home') }}" class="btn btn-secondary">Retour</a>
+</div>
 {% endblock %}
+

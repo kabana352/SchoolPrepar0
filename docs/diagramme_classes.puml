@@ -31,6 +31,6 @@ Filiere ||--o{ RendezVous
 Etablissement ||--o{ Filiere
 Conseiller ||--o{ RendezVous
 
-note bottom: Entités inférées des controllers/templates
+note bottom: Entités inférées des contrôleurs et templates
 @enduml
 

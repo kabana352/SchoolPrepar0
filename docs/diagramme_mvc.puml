@@ -1,7 +1,7 @@
 @startuml
 title Architecture MVC - SchoolPrepar
 
-package "Controller" {
+package "Contrôleur" {
   [HomeController]
   [FiliereController]
   [EtablissementController]
@@ -11,17 +11,17 @@ package "Controller" {
   [AdminController]
 }
 
-package "Model" {
-  note right: Entités Doctrine\n(Filiere, Etablissement,\nRendezVous, etc.)
+package "Modèle" {
+  note right: Entités Doctrine\n(Filière, Établissement,\nRendez-vous, etc.)
 }
 
-package "View" {
-  [Twig Templates:\nhome/, filiere/, etc.]
+package "Vue" {
+  [Templates Twig :\nhome/, filiere/, etc.]
 }
 
-Controller --> Model
-Controller --> View : render()
+Contrôleur --> Modèle
+Contrôleur --> Vue : render()
 
-Model --> "DB" : Doctrine ORM
+Modèle --> \"Base de données\" : Doctrine ORM
 @enduml
 

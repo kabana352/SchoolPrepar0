@@ -1,15 +1,13 @@
-{% extends 'base.html.twig' %}
 
-{% block title %}Événements{% endblock %}
+{% extends 'front/base_front.html.twig' %}
+
+{% block title %}Événements - SCHOOLPREPAR{% endblock %}
 
 {% block body %}
-
-<h2>Événements & Webinaires</h2>
-
-<ul>
-<li>Conférence sur les métiers du numérique</li>
-<li>Webinaire orientation après le Bac</li>
-<li>Salon des universités</li>
-</ul>
-
+<div class="container my-5">
+    <h1 class="mb-4">Liste des Événements</h1>
+    <p>Événements et salons (à développer).</p>
+    <a href="{{ path('home') }}" class="btn btn-primary">Retour Accueil</a>
+</div>
 {% endblock %}
+

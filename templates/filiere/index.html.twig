@@ -1,16 +1,13 @@
-{% extends 'base.html.twig' %}
 
-{% block title %}Filières{% endblock %}
+{% extends 'front/base_front.html.twig' %}
+
+{% block title %}Filières - SCHOOLPREPAR{% endblock %}
 
 {% block body %}
-
-<h2>Liste des filières</h2>
-
-<ul>
-<li><a href="/filieres/1">Informatique</a></li>
-<li><a href="/filieres/2">Médecine</a></li>
-<li><a href="/filieres/3">Droit</a></li>
-<li><a href="/filieres/4">Gestion</a></li>
-</ul>
-
+<div class="container my-5">
+    <h1 class="mb-4">Liste des Filières</h1>
+    <p>Page des filières de préparation scolaire (à développer avec entités Doctrine).</p>
+    <a href="{{ path('home') }}" class="btn btn-primary">Retour Accueil</a>
+</div>
 {% endblock %}
+

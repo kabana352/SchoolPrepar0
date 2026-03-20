@@ -1,0 +1,14 @@
+
+{% extends 'front/base_front.html.twig' %}
+
+{% block title %}Détail Établissement - SCHOOLPREPAR{% endblock %}
+
+{% block body %}
+<div class="container my-5">
+    <h1>Établissement {{ id }}</h1>
+    <p>Lycée Louis le Grand, Paris.</p>
+    <p>IPNET INSTITUTE OF TECHNOLOGY.</P>
+    <a href="{{ path('etablissements') }}" class="btn btn-primary">Retour Liste</a>
+</div>
+{% endblock %}
+

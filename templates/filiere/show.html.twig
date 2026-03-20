@@ -1,15 +1,13 @@
-{% extends 'base.html.twig' %}
 
-{% block title %}Détail Filière{% endblock %}
+{% extends 'front/base_front.html.twig' %}
+
+{% block title %}Détail Filière - SCHOOLPREPAR{% endblock %}
 
 {% block body %}
-
-<h2>Détail de la filière</h2>
-
-<p><strong>Description :</strong> Formation spécialisée.</p>
-
-<p><strong>Conditions d’admission :</strong> Bac scientifique.</p>
-
-<p><strong>Débouchés :</strong> Développeur, ingénieur, analyste.</p>
-
+<div class="container my-5">
+    <h1>Détail Filière {{ id }}</h1>
+    <p>Description de la filière (ex: CPGE Scientifique).</p>
+    <a href="{{ path('filieres') }}" class="btn btn-primary">Retour Liste</a>
+</div>
 {% endblock %}
+
